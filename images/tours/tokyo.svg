@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="tkSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FBCFE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#tkSky)"/>
+  <circle cx="465" cy="115" r="42" fill="#EF4444" opacity="0.88"/>
+  <polygon points="90,320 265,135 440,320" fill="#1E3A8A"/>
+  <polygon points="265,135 215,188 250,180 265,196 285,180 315,188" fill="#FFFFFF"/>
+  <rect x="0" y="315" width="600" height="85" fill="#0F172A" opacity="0.85"/>
+  <rect x="440" y="235" width="12" height="85" fill="#DC2626"/>
+  <rect x="520" y="235" width="12" height="85" fill="#DC2626"/>
+  <rect x="425" y="230" width="122" height="12" rx="4" fill="#DC2626"/>
+  <rect x="434" y="250" width="104" height="8" fill="#DC2626"/>
+  <circle cx="85" cy="245" r="34" fill="#F472B6" opacity="0.9"/>
+  <circle cx="122" cy="255" r="28" fill="#F9A8D4" opacity="0.9"/>
+  <rect x="28" y="28" width="165" height="32" rx="16" fill="#FFFFFF" opacity="0.92"/>
+  <text x="110" y="49" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#006494" text-anchor="middle">TOKYO • NHẬT BẢN</text>
+</svg>

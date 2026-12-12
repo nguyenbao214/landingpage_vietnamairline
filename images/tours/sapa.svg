@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky4)"/>
+  <polygon points="0,330 160,130 330,330" fill="#0F766E"/>
+  <polygon points="160,130 120,180 155,170 175,188 200,180" fill="#FFFFFF" opacity="0.9"/>
+  <polygon points="210,330 390,95 570,330" fill="#115E59"/>
+  <polygon points="390,95 348,150 385,142 405,158 432,150" fill="#FFFFFF" opacity="0.95"/>
+  <path d="M0 315 Q150 280 300 320 T600 300 L600 400 L0 400 Z" fill="#15803D"/>
+  <ellipse cx="260" cy="210" rx="75" ry="20" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="470" cy="190" rx="85" ry="22" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="28" y="28" width="165" height="32" rx="16" fill="#FFFFFF" opacity="0.92"/>
+  <text x="110" y="49" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#006494" text-anchor="middle">SAPA • FANSIPAN</text>
+</svg>

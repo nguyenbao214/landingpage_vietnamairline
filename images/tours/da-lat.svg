@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F4C81"/>
+      <stop offset="60%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#FCE7F3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky3)"/>
+  <path d="M0 240 Q140 165 280 225 T600 205 L600 400 L0 400 Z" fill="#1E3A8A" opacity="0.45"/>
+  <path d="M0 275 Q170 235 330 270 T600 265 L600 400 L0 400 Z" fill="#065F46"/>
+  <polygon points="85,310 110,220 135,310" fill="#064E3B"/>
+  <polygon points="130,320 160,210 190,320" fill="#047857"/>
+  <polygon points="440,315 470,220 500,315" fill="#064E3B"/>
+  <polygon points="490,325 520,235 550,325" fill="#047857"/>
+  <rect y="320" width="600" height="80" fill="#38BDF8" opacity="0.55"/>
+  <rect x="28" y="28" width="130" height="32" rx="16" fill="#FFFFFF" opacity="0.92"/>
+  <text x="93" y="49" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#006494" text-anchor="middle">ĐÀ LẠT</text>
+</svg>

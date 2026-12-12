@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <circle cx="470" cy="145" r="46" fill="#FBBF24" opacity="0.95"/>
+  <circle cx="470" cy="145" r="64" fill="#FDE68A" opacity="0.3"/>
+  <path d="M0 245 Q150 225 320 245 T600 240 L600 400 L0 400 Z" fill="url(#sea)"/>
+  <path d="M0 320 Q180 285 360 330 T600 315 L600 400 L0 400 Z" fill="#F59E0B" opacity="0.85"/>
+  <path d="M90 340 Q105 245 140 190" stroke="#78350F" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M140 190 Q105 170 78 195 M140 190 Q120 150 155 148 M140 190 Q175 162 195 190 M140 190 Q168 198 182 222" stroke="#15803D" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M350 265 L405 265 L392 280 L360 280 Z" fill="#FFFFFF"/>
+  <path d="M376 225 L376 265 L402 260 Z" fill="#F8FAFC"/>
+  <rect x="28" y="28" width="142" height="32" rx="16" fill="#FFFFFF" opacity="0.9"/>
+  <text x="99" y="49" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#006494" text-anchor="middle">PHÚ QUỐC</text>
+</svg>

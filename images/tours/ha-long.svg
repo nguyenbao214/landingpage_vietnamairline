@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="hlSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="70%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#hlSky)"/>
+  <circle cx="320" cy="155" r="42" fill="#FDBA74"/>
+  <path d="M40 265 Q80 155 125 265 Z" fill="#0F766E"/>
+  <path d="M110 265 Q165 125 225 265 Z" fill="#115E59"/>
+  <path d="M360 265 Q415 135 470 265 Z" fill="#0F766E"/>
+  <path d="M445 265 Q505 150 565 265 Z" fill="#134E4A"/>
+  <rect y="265" width="600" height="135" fill="#0284C7"/>
+  <path d="M235 290 L335 290 L318 312 L250 312 Z" fill="#78350F"/>
+  <path d="M265 242 L265 290 L292 282 Z" fill="#FEF3C7"/>
+  <path d="M298 250 L298 290 L322 284 Z" fill="#FDE68A"/>
+  <rect x="28" y="28" width="145" height="32" rx="16" fill="#FFFFFF" opacity="0.92"/>
+  <text x="100" y="49" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#006494" text-anchor="middle">HẠ LONG</text>
+</svg>

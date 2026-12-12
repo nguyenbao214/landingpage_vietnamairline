@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ Hàng — Vietnam airlines</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Giỏ Hàng Của Bạn</h1>
+        <p>Quản lý các chuyến bay và tour du lịch bạn đã chọn trước khi xác nhận đặt chỗ.</p>
+      </div>
+    </section>
+
+    <div class="container" id="cart-page-root"></div>
+  </main>
+
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+    <div class="modal-box">
+      <div class="badge badge-success" style="margin-bottom:12px;">Đặt chỗ thành công</div>
+      <h2 id="checkout-modal-title">Cảm ơn bạn đã chọn Vietnam airlines!</h2>
+      <p style="color:var(--text-muted);" id="checkout-modal-summary"></p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap;">
+        <a href="index.html" class="btn btn-primary">Về Trang chủ</a>
+        <button type="button" class="btn btn-ghost" id="close-checkout-modal">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data/airlines.js"></script>
+  <script src="js/utils/format.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/components/layout.js"></script>
+  <script src="js/pages/cart.js"></script>
+</body>
+</html>
